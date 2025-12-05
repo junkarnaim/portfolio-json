@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "type": "portfolio",
+  "config": {
+    "theme": "modern-dark",
+    "accentColor": "#3b82f6"
+  },
+  "profile": {
+    "name": "Junkar Naim ",
+    "tagline": "Full Stack devoloer",
+    "avatar": "https://github.com/junkarnaim/gmail",
+    "location": "Herampur,Murshidabad",
+    "email": "junkarnaim2@icloud.com",
+    "resumeUrl": ""
+  },
+  "socials": [
+    {
+      "platform": "github",
+      "url": "https://github.com/junkarnaim"
+    },
+    {
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/in/junkar-naim-14773a249/"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Dumkal Institute Engineering & Technology",
+      "degree": "CSE",
+      "year": "2023-26",
+      "grade": ""
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": [
+        "JavaScript",
+        ""
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Ecommerce With Ai Recomendation",
+      "description": "Layer,Core Technology,Purpose,Key Integrations\nFrontend,React.js,Building the Single-Page Application (SPA) and managing UI state.,Tailwind CSS (Utility-first styling for responsiveness)\nBackend,Node.js / Express.js,Creating the RESTful API and handling server logic.,Google Gemini (AI for recommendations/search)\nDatabase,PostgreSQL,\"Relational database for strong data integrity, schema enforcement, and complex querying.\",\"Advanced SQL (JOINs, Cascading Deletes)\"\nServices,Stripe,Secure payment processing and transaction handling.,Cloudinary (Product image storage and delivery)",
+      "url": "",
+      "techStack": []
+    }
+  ]
+}
